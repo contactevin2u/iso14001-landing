@@ -68,7 +68,7 @@ const faqs = [
     answer: 'ISO 14001 can be a foundation for a carbon neutrality journey. It requires you to identify and measure significant environmental aspects — including carbon emissions sources. While ISO 14001 itself doesn\'t mandate carbon neutrality, the management system it creates enables you to set carbon reduction targets, track progress, and demonstrate measurable improvements. Our Enterprise package includes a carbon neutrality roadmap to guide your long-term decarbonization strategy.',
   },
   {
-    question: 'What are the requirements for becoming a Bursa-listed supply chain supplier?',
+    question: 'Why do Bursa-listed companies ask their suppliers for environmental information?',
     answer: 'Bursa Malaysia requires listed issuers to publish sustainability statements, and many listed companies ask their suppliers for environmental information as part of that reporting. Suppliers may be asked to show environmental credentials, provide ESG data or describe how they manage environmental impacts. ISO 14001 certification gives you a documented environmental management system, tracking processes and a certificate from an accredited certification body that you can point to.',
   },
 ]
