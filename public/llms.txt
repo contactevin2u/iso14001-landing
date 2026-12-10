@@ -39,6 +39,7 @@
 - https://esgiso.com/iso-14001-cost-malaysia — consulting packages and certification body fee components
 - https://esgiso.com/iso-14001-benefits — what an ISO 14001 EMS can help an organisation with
 - https://esgiso.com/circular-economy-medical-equipment-iso-14001 — renting, reuse and buy-back of medical equipment in ISO 14001 (6.1.2, 8.1), SW110 scheduled waste and ESG reporting
+- https://esgiso.com/waste-batteries-mobility-equipment-iso-14001 — waste batteries from wheelchairs, hoists and oxygen concentrators: scheduled waste codes SW102, SW103 and SW110, household e-waste collection, IATA lithium limits and the ISO 14001 aspects register
 - https://esgiso.com/about — company and founder information
 - https://esgiso.com/media — the founder's media appearances
 - https://esgiso.com/llms-full.txt — extended version of this file
