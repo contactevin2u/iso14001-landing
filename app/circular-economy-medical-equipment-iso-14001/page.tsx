@@ -45,7 +45,7 @@ const articleSchema = {
   url: PAGE_URL,
   mainEntityOfPage: PAGE_URL,
   datePublished: '2026-12-09',
-  dateModified: '2026-12-09',
+  dateModified: '2026-12-10',
   inLanguage: 'en-MY',
   author: { '@id': 'https://esgiso.com/#founder' },
   publisher: { '@id': 'https://esgiso.com/#organization' },
@@ -229,7 +229,11 @@ export default function CircularEconomyMedicalEquipment() {
                 Electric beds, oxygen concentrators and powered wheelchairs contain motors, control boards and in
                 some cases batteries. When those assemblies are thrown away, check whether they fall under SW110;
                 DOE lists guidance on clarifying waste classification under the Regulations on its scheduled
-                waste page. Where they do, the Regulations place duties on the waste generator, including:
+                waste page. Batteries removed from equipment have codes of their own, set out in our guide to{' '}
+                <a href="/waste-batteries-mobility-equipment-iso-14001" className={link}>
+                  waste batteries from mobility and care equipment
+                </a>
+                . Where they do, the Regulations place duties on the waste generator, including:
               </p>
               <ul className="list-disc pl-6 text-gray-600 space-y-2 mb-4">
                 <li>

@@ -12,6 +12,7 @@ const GUIDES = [
   { href: '/iso-14001-cost-malaysia', title: 'ISO 14001 Certification Cost in Malaysia' },
   { href: '/iso-14001-benefits', title: 'Benefits of ISO 14001' },
   { href: '/circular-economy-medical-equipment-iso-14001', title: 'Circular Economy for Medical Equipment' },
+  { href: '/waste-batteries-mobility-equipment-iso-14001', title: 'Waste Batteries From Mobility and Care Equipment' },
   { href: '/about', title: 'About AA Alive Sdn Bhd' },
 ]
 
